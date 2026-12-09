@@ -2,6 +2,7 @@ import { SOCIAL_IMAGES } from "@/lib/seo";
 import type { Metadata } from "next";
 import "./globals.css";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
+import AnalyticsConsent from "@/components/ui/AnalyticsConsent";
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://valinztech.com";
 
@@ -45,6 +46,7 @@ export default function RootLayout({
       <body className="font-sans pb-24 lg:pb-0">
         {children}
         <StickyMobileCTA />
+        <AnalyticsConsent />
       </body>
     </html>
   );

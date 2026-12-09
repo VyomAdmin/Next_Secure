@@ -7,7 +7,7 @@ const slides = [
   {
     id: 'home',
     image: '/crousel/IMG_home.webp',
-    mobileImage: '/crousel/mobile_backbround.jpeg',
+    mobileImage: '/crousel/mobile_backbround.webp',
     imagePosition: 'center center',
     title: 'Adding value & intelligence to technology',
     subtitle: 'Privacy • Security • AI',
@@ -17,7 +17,7 @@ const slides = [
   {
     id: 'allservices',
     image: '/crousel/IMG_allservices.webp',
-    mobileImage: '/crousel/mobile_backbround.jpeg',
+    mobileImage: '/crousel/mobile_backbround.webp',
     imagePosition: '62% center',
     title: 'Comprehensive Technology Assurance',
     subtitle: 'Intelligence-driven consulting',
@@ -27,7 +27,7 @@ const slides = [
   {
     id: 'dpdpa',
     image: '/crousel/IMG_DPDPA.webp',
-    mobileImage: '/crousel/mobile_backbround.jpeg',
+    mobileImage: '/crousel/mobile_backbround.webp',
     imagePosition: '64% center',
     title: 'DPDPA Compliance Services',
     subtitle: "India's Data Protection Act 2023",

@@ -19,6 +19,7 @@ const sections = [
         paragraphs: [
             'We may collect information that you provide directly to us, including your name, email address, phone number, company name, and any details you share through our contact forms, email, phone, or consultation requests.',
             'We may also collect limited technical information when you use our website, such as browser type, device information, referral data, and basic usage analytics needed to operate, secure, and improve the site.',
+            'With your consent, we use Microsoft Clarity to record anonymised session activity (such as clicks, scrolling and page views) to improve the site. Clarity is not loaded until you accept the notice, and you can decline it. Clarity data is processed by Microsoft under its own privacy terms.',
         ],
     },
     {

@@ -11,7 +11,7 @@ const securityHeaders = [
   {
     key: "Content-Security-Policy-Report-Only",
     value:
-      "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.clarity.ms https://c.bing.com; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; report-uri /api/csp-report",
   },
 ];
 
@@ -20,7 +20,11 @@ const nextConfig: NextConfig = {
     root: path.resolve(__dirname),
   },
   async redirects() {
-    return [{ source: '/about-contact', destination: '/contact', permanent: true }];
+    return [
+      { source: '/about-contact', destination: '/contact', permanent: true },
+      // www -> apex, so one host is indexed (Vercel serves both domains from this app)
+      { source: '/:path*', has: [{ type: 'host', value: 'www.valinztech.com' }], destination: 'https://valinztech.com/:path*', permanent: true },
+    ];
   },
   async headers() {
     return [
