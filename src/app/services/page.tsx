@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import React from 'react';
 import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
@@ -17,13 +18,13 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/services',
     },
-    openGraph: {
+    openGraph: { images: SOCIAL_IMAGES,
         title: 'Technology Assurance & Consulting Services | ValinzTech',
         description:
             'Intelligence-driven consulting across cybersecurity, privacy, AI governance, and compliance.',
         url: '/services',
     },
-    twitter: {
+    twitter: { card: 'summary_large_image', images: SOCIAL_IMAGES,
         title: 'Technology Assurance & Consulting Services | ValinzTech',
         description:
             'Intelligence-driven consulting across cybersecurity, privacy, AI governance, and compliance.',

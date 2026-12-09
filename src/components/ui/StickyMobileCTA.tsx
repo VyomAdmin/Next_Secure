@@ -9,8 +9,6 @@ const StickyMobileCTA = () => {
     const pathname = usePathname();
 
     useEffect(() => {
-        setIsVisible(true);
-
         const target = document.getElementById('contact-form') || document.getElementById('contact');
         if (!target) {
             return;
@@ -28,7 +26,10 @@ const StickyMobileCTA = () => {
         );
 
         observer.observe(target);
-        return () => observer.disconnect();
+        return () => {
+            observer.disconnect();
+            setIsVisible(true); // reset on route change (setState in cleanup, not in the effect body)
+        };
     }, [pathname]);
 
     return (

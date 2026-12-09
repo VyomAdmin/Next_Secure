@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import type { Metadata } from 'next';
 import LegalPageLayout from '@/components/legal/LegalPageLayout';
 
@@ -8,6 +9,8 @@ export const metadata: Metadata = {
     alternates: {
         canonical: '/terms-of-service',
     },
+    openGraph: { images: SOCIAL_IMAGES, title: 'Terms of Service | ValinzTech', url: '/terms-of-service' },
+    twitter: { card: 'summary_large_image', images: SOCIAL_IMAGES },
 };
 
 const sections = [

@@ -23,7 +23,7 @@ const AIFAQ = () => {
                             </span>
                         </div>
                         <h2 className="text-3xl sm:text-5xl font-black text-white mb-6 tracking-tight uppercase">
-                            AI Infra & Governance Inquiries
+                            AI Governance & Infra Inquiries
                         </h2>
                         <p className="text-base text-slate-400 font-medium max-w-xl mx-auto">
                             Clear answers to key architectural, security, and compliance questions regarding modern enterprise AI.

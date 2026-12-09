@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from "@/lib/seo";
 import type { Metadata } from "next";
 import "./globals.css";
 import StickyMobileCTA from "@/components/ui/StickyMobileCTA";
@@ -22,27 +23,16 @@ export const metadata: Metadata = {
     description:
       "Technology governance, sovereign AI infrastructure, DPDPA readiness, and risk advisory support.",
     url: "/",
-    images: [
-      {
-        url: "/crousel/IMG_home.PNG",
-        width: 1200,
-        height: 630,
-        alt: "ValinzTech Enterprise Technology & Governance",
-      },
-    ],
+    images: SOCIAL_IMAGES,
   },
   twitter: {
     card: "summary_large_image",
+    images: SOCIAL_IMAGES,
     title: "ValinzTech | Enterprise Technology, Cybersecurity & AI Governance",
     description:
       "Technology governance, sovereign AI infrastructure, DPDPA readiness, and risk advisory support.",
-    images: ["/crousel/IMG_home.PNG"],
   },
-  icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    shortcut: "/icon.svg",
-    apple: "/icon.svg",
-  },
+  // favicon.ico, icon.svg and apple-icon.png come from the file conventions in src/app.
 };
 
 export default function RootLayout({

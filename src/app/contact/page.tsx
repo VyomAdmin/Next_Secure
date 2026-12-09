@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -15,8 +16,8 @@ export const metadata: Metadata = {
     title: 'Contact Us',
     description,
     alternates: { canonical: '/contact' },
-    openGraph: { title: 'Contact Us | ValinzTech', description, url: '/contact' },
-    twitter: { title: 'Contact Us | ValinzTech', description },
+    openGraph: { images: SOCIAL_IMAGES, title: 'Contact Us | ValinzTech', description, url: '/contact' },
+    twitter: { card: 'summary_large_image', images: SOCIAL_IMAGES, title: 'Contact Us | ValinzTech', description },
 };
 
 export default function ContactPage() {

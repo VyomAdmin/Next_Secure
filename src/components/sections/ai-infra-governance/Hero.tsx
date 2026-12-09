@@ -1,5 +1,4 @@
 import React from 'react';
-import Link from 'next/link';
 import { ArrowRight, ChevronRight, Cpu, ShieldCheck, Zap } from 'lucide-react';
 import Button from '../../ui/Button';
 
@@ -44,20 +43,20 @@ const Hero = () => {
 
                     {/* Headline */}
                     <h1 className="mx-auto mb-6 max-w-4xl text-4xl font-black uppercase leading-[1.08] tracking-tight text-white sm:text-5xl md:mx-0 md:mb-8 md:text-6xl lg:text-7xl">
-                        AI Infra, Build <br className="hidden sm:inline" />
+                        AI Governance & Compliance <br className="hidden sm:inline" />
                         <span className="bg-gradient-to-r from-blue-400 via-[#64ffda] to-indigo-300 bg-clip-text text-transparent">
-                            & Governance
+                            + AI Infra & Build
                         </span>
                     </h1>
 
                     {/* Subheading */}
                     <h2 className="mx-auto mb-6 max-w-3xl text-lg font-bold text-slate-200 sm:text-xl md:mx-0 md:mb-8 md:text-2xl leading-snug">
-                        Scale sovereign, high-performance AI systems with institutional security and regulatory compliance.
+                        EU AI Act, ISO/IEC 42001 and NIST AI RMF readiness, plus sovereign, high-performance AI infrastructure.
                     </h2>
 
                     {/* Description */}
                     <p className="mx-auto mb-10 max-w-3xl font-sans text-sm font-medium leading-relaxed text-indigo-100/80 sm:text-base md:mx-0 md:mb-12 md:text-lg">
-                        From GPU compute sizing and distributed inference optimization to custom LLM/RAG pipeline builds and autonomous safety guardrails. We help enterprises navigate the full artificial intelligence lifecycle while adhering to the EU AI Act, MeitY guidelines, and NIST AI RMF.
+                        From GPU compute sizing and distributed inference optimization to custom LLM/RAG pipeline builds and autonomous safety guardrails. We help enterprises navigate the full artificial intelligence lifecycle while adhering to the EU AI Act, ISO/IEC 42001, MeitY guidelines, and NIST AI RMF.
                     </p>
 
                     {/* CTA Actions */}

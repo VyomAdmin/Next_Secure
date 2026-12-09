@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const slides = [
   {
     id: 'home',
-    image: '/crousel/IMG_home.PNG',
+    image: '/crousel/IMG_home.webp',
     mobileImage: '/crousel/mobile_backbround.jpeg',
     imagePosition: 'center center',
     title: 'Adding value & intelligence to technology',
@@ -16,7 +16,7 @@ const slides = [
   },
   {
     id: 'allservices',
-    image: '/crousel/IMG_allservices.PNG',
+    image: '/crousel/IMG_allservices.webp',
     mobileImage: '/crousel/mobile_backbround.jpeg',
     imagePosition: '62% center',
     title: 'Comprehensive Technology Assurance',
@@ -26,7 +26,7 @@ const slides = [
   },
   {
     id: 'dpdpa',
-    image: '/crousel/IMG_DPDPA.PNG',
+    image: '/crousel/IMG_DPDPA.webp',
     mobileImage: '/crousel/mobile_backbround.jpeg',
     imagePosition: '64% center',
     title: 'DPDPA Compliance Services',
@@ -116,8 +116,8 @@ const HeroCarousel = () => {
                     </span>
                   </div>
 
-                  {/* only the visible slide is the page h1 */}
-                  {React.createElement(index === currentSlide ? 'h1' : 'h2', { className: "mx-auto mb-5 max-w-[20rem] text-3xl font-black uppercase leading-tight tracking-normal text-white sm:text-5xl md:mx-0 md:mb-6 md:max-w-3xl md:text-6xl lg:text-6xl" }, slide.subtitle)}
+                  {/* fixed h1 on slide 0 so the page h1 never changes with the rotation */}
+                  {React.createElement(index === 0 ? 'h1' : 'h2', { className: "mx-auto mb-5 max-w-[20rem] text-3xl font-black uppercase leading-tight tracking-normal text-white sm:text-5xl md:mx-0 md:mb-6 md:max-w-3xl md:text-6xl lg:text-6xl" }, slide.subtitle)}
 
                   <p className="mx-auto mb-8 max-w-[17rem] text-sm font-medium leading-relaxed text-indigo-100/90 sm:max-w-[20rem] sm:text-base md:mx-0 md:mb-10 md:max-w-2xl md:text-xl">
                     {slide.description}

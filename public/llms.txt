@@ -1,0 +1,14 @@
+# ValinzTech
+
+> ValinzTech is an India-based technology governance consultancy covering DPDPA 2023 compliance, cybersecurity consulting, privacy and data protection, audits and technical assessments, and AI governance and infrastructure.
+
+## Services
+- [All services](https://valinztech.com/services): cybersecurity consulting, privacy and data protection, audits and assessments, compliance and risk management
+- [DPDPA 2023 compliance](https://valinztech.com/dpdpa-compliance): readiness assessment, privacy governance, implementation support
+- [AI governance and infrastructure](https://valinztech.com/ai-infra-governance): EU AI Act, ISO/IEC 42001, NIST AI RMF, AI compute sizing and model pipelines
+
+## Company
+- [About](https://valinztech.com/about)
+- [Contact](https://valinztech.com/contact)
+- [Privacy policy](https://valinztech.com/privacy-policy)
+- [Terms of service](https://valinztech.com/terms-of-service)

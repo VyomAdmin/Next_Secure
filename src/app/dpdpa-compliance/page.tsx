@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -18,13 +19,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/dpdpa-compliance',
   },
-  openGraph: {
+  openGraph: { images: SOCIAL_IMAGES,
     title: 'DPDPA 2023 Compliance & Readiness Advisory | ValinzTech',
     description:
       'Comprehensive DPDPA 2023 compliance services and privacy governance frameworks.',
     url: '/dpdpa-compliance',
   },
-  twitter: {
+  twitter: { card: 'summary_large_image', images: SOCIAL_IMAGES,
     title: 'DPDPA 2023 Compliance & Readiness Advisory | ValinzTech',
     description:
       'Comprehensive DPDPA 2023 compliance services and privacy governance frameworks.',

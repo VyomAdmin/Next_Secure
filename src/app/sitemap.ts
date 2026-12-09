@@ -2,51 +2,24 @@ import type { MetadataRoute } from "next";
 
 const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://valinztech.com";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+type Freq = "weekly" | "monthly" | "yearly";
 
-  return [
-    {
-      url: `${BASE_URL}/`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${BASE_URL}/services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/dpdpa-compliance`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/ai-infra-governance`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/contact`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/privacy-policy`,
-      lastModified: now,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${BASE_URL}/terms-of-service`,
-      lastModified: now,
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-  ];
+// Bump a page's date only when its content changes (a build-time new Date() gave every URL the same lastmod).
+const routes: [path: string, lastModified: string, changeFrequency: Freq, priority: number][] = [
+  ["/", "2026-12-09", "weekly", 1.0],
+  ["/services", "2026-11-07", "weekly", 0.9],
+  ["/dpdpa-compliance", "2026-11-07", "weekly", 0.9],
+  ["/ai-infra-governance", "2026-12-09", "weekly", 0.9],
+  ["/contact", "2026-11-07", "monthly", 0.8],
+  ["/privacy-policy", "2026-04-10", "yearly", 0.3],
+  ["/terms-of-service", "2026-03-29", "yearly", 0.3],
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  return routes.map(([path, lastModified, changeFrequency, priority]) => ({
+    url: `${BASE_URL}${path}`,
+    lastModified: new Date(lastModified),
+    changeFrequency,
+    priority,
+  }));
 }

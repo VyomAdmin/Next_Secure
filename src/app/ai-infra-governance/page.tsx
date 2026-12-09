@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -10,11 +11,15 @@ import AIFinalCTA from '@/components/sections/ai-infra-governance/AIFinalCTA';
 import { aiInfraServiceSchema } from '@/lib/structuredData';
 
 export const metadata: Metadata = {
-    title: 'AI Infra, Build & Governance Services',
+    title: 'AI Governance & Compliance: EU AI Act, ISO 42001, NIST AI RMF',
     description:
-        'Enterprise AI compute sizing, high-throughput model pipeline engineering, and sovereign AI governance, safety guardrails, and compliance (EU AI Act, MeitY, NIST AI RMF).',
+        'AI governance and compliance advisory (EU AI Act, ISO/IEC 42001, NIST AI RMF, MeitY) plus enterprise AI compute sizing and high-throughput model pipeline engineering.',
     alternates: {
         canonical: '/ai-infra-governance',
+    },
+    openGraph: { images: SOCIAL_IMAGES,
+        title: 'AI Governance & Compliance: EU AI Act, ISO 42001, NIST AI RMF | ValinzTech',
+        url: '/ai-infra-governance',
     },
 };
 

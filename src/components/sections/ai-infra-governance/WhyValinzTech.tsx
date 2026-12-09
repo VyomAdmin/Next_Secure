@@ -46,7 +46,7 @@ const WhyValinzTech = () => {
                     </div>
                     <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white mb-6 tracking-tight uppercase">
                         Why Enterprises Trust ValinzTech <br className="hidden sm:inline" />
-                        <span className="text-slate-400">For AI Infrastructure & Governance</span>
+                        <span className="text-slate-400">For AI Governance (EU AI Act, NIST AI RMF) & Infrastructure</span>
                     </h2>
                     <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-medium max-w-2xl mx-auto">
                         Combining deep cloud and ML systems engineering with world-class cybersecurity and regulatory compliance advisory.

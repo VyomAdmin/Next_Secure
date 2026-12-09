@@ -72,7 +72,7 @@ const ArchitectureLifecycle = () => {
                     </div>
                     <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-white mb-6 tracking-tight uppercase">
                         Our 4-Phase AI Engineering <br className="hidden sm:inline" />
-                        <span className="text-slate-400">& Governance Lifecycle</span>
+                        <span className="text-slate-400">& AI Governance Lifecycle (ISO 42001)</span>
                     </h2>
                     <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-medium max-w-2xl mx-auto">
                         A systematic, engineering-first engagement model that guarantees low-latency performance, strict security, and continuous regulatory compliance.

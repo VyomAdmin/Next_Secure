@@ -1,3 +1,4 @@
+import { SOCIAL_IMAGES } from '@/lib/seo';
 import React from 'react';
 import type { Metadata } from 'next';
 import Header from '@/components/layout/Header';
@@ -18,13 +19,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/',
   },
-  openGraph: {
+  openGraph: { images: SOCIAL_IMAGES,
     title: 'ValinzTech | Enterprise Technology, Cybersecurity & AI Governance',
     description:
       'Intelligence-driven technology governance, sovereign AI infrastructure, DPDPA readiness, and risk advisory support.',
     url: '/',
   },
-  twitter: {
+  twitter: { card: 'summary_large_image', images: SOCIAL_IMAGES,
     title: 'ValinzTech | Enterprise Technology, Cybersecurity & AI Governance',
     description:
       'Intelligence-driven technology governance, sovereign AI infrastructure, DPDPA readiness, and risk advisory support.',
